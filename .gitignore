@@ -1,0 +1,11 @@
+# 独立的git仓库
+learning_pro/
+
+# macOS
+.DS_Store
+
+# 编译文件
+*.o
+*.exe
+*.out
+a.out
